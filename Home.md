@@ -20,7 +20,7 @@ By Riya Mary Roy
 
 # Code
 
-<replace_github_link>
+https://github.com/IBM/snap-and-translate
 
 # Demo
 
