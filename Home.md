@@ -32,7 +32,7 @@ TODO
 
 # Overview
 
-In this Code Pattern, we will create a hybrid mobile app using Apache Cordova and Node.js server application running on IBM Cloud Kubernetes service that uses Tesseract OCR to recognize text in images and Watson Language Translator to translate the recognized text. This mobile app translates the recognized text from the images captured or uploaded from the photo album.
+In this Code Pattern, we will create a hybrid mobile app using Apache Cordova and Node.js server application running on IBM Cloud Kubernetes service that uses Tesseract OCR to recognize text in images, Watson Language Translator to translate the recognized text and Watson Natural Language Understanding to extract emotion,sentiment from the text. This mobile app translates the recognized text from the images captured or uploaded from the photo album.
 
 When the reader has completed this Code Pattern, they will understand how to:
 
@@ -40,6 +40,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 * Create Node.js apps that capture, recognize and translate text using Watson services.
 * Deploy Tesseract OCR on IBM Cloud Kubernetes service to recognize text and bind Watson service to cluster.
 * Translate recognized text using Watson Language Translator.
+* Extract sentiment, emotion from the text using Watson Natural Language Understanding.
 
 # Flow
 
@@ -47,19 +48,20 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 1. The user interacts with the mobile app and captures an image or selects an image from the photo album.
 2. The image is passed to the Node.js server application that is running on IBM Cloud Kubernetes service which uses Tesseract OCR to recognize text in an image.
-3. Watson Language Translator translates the recognized text.
-4. Recognized text and language translator result is returned to the mobile app for display.
+3. Node.js app uses Watson language translator service to translate the recognized text and Watson Natural Language Understanding to return the sentiment & emotion of the translated text.
+4. Recognized text,translated language,sentiment and emotion result is returned to the mobile app for display.
 
 # Included components
 
 * [IBM Cloud Container Service](https://console.bluemix.net/docs/containers/container_index.html): IBM Bluemix Container Service manages highly available apps inside Docker containers and Kubernetes clusters on the IBM Cloud.
 * [Watson Language Translator](https://www.ibm.com/watson/services/language-translator/): IBM Watson Language Translator is a service that enables you to dynamically translate news, patents or conversational documents.
+* [Watson Natural Language Understanding](https://www.ibm.com/watson/developercloud/natural-language-understanding.html): An IBM Cloud service that can analyze text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
 
 # Featured technologies
 
 * [Apache Cordova](https://cordova.apache.org/): An an open-source mobile development framework to build hybrid mobile apps.
 * [Node.js](https://nodejs.org/): An open-source JavaScript run-time environment for executing server-side JavaScript code.
-* [Tesseract OCR](https://nodejs.org/): An open-source Optical Character Recognition(OCR) engine.
+* [Tesseract OCR](https://github.com/tesseract-ocr/): An open-source Optical Character Recognition(OCR) engine.
 
 # Blog
 
