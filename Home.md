@@ -16,7 +16,7 @@ Built for developers who are looking to recognize text from images and translate
 
 # Author
 
-By Riya Mary Roy
+By Riya Mary Roy and Sanjeev Ghimire
 
 # Code
 
@@ -49,7 +49,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 1. The user interacts with the mobile app and captures an image or selects an image from the photo album.
 2. The image is passed to the Node.js server application that is running on IBM Cloud Kubernetes service which uses Tesseract OCR to recognize text in an image.
 3. Node.js app uses Watson language translator service to translate the recognized text and Watson Natural Language Understanding to return the sentiment & emotion of the translated text.
-4. Recognized text,translated language,sentiment and emotion result is returned to the mobile app for display.
+4. Recognized text, translated language, sentiment and emotion result is returned to the mobile app for display.
 
 # Included components
 
@@ -69,6 +69,6 @@ TODO
 
 # Links
 
-* [Watson Node.js SDK](https://github.com/watson-developer-cloud/node-sdk):Visit the Node.js library to access IBM Watson services.
-* [Create Kubernetes cluster](https://console.bluemix.net/docs/containers/cs_tutorials.html#objectives): Tutorial- Creating Kubernetes Cluster and adding Watson service to cluster.
+* [Watson Node.js SDK](https://github.com/watson-developer-cloud/node-sdk): Visit the Node.js library to access IBM Watson services.
+* [Create Kubernetes cluster](https://console.bluemix.net/docs/containers/cs_tutorials.html#objectives): Tutorial- Creating Kubernetes Cluster and adding Watson service to the cluster.
 * [Sample Node.js application for Language Translator](https://github.com/watson-developer-cloud/language-translator-nodejs): Sample Node.JS application for Watson Language Translator service
