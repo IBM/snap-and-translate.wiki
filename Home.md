@@ -44,7 +44,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Flow
 
-![Architecture diagram](https://raw.githubusercontent.com/IBM/snap-and-translate/master/doc/source/images/architecture-v3.png)
+![Architecture diagram](https://raw.githubusercontent.com/IBM/snap-and-translate/master/doc/source/images/architecture-v4.png)
 
 1. The user interacts with the mobile app and captures an image or selects an image from the photo album.
 2. The image is passed to the Node.js server application that is running on IBM Cloud Kubernetes service which uses Tesseract OCR to recognize text in an image.
@@ -65,7 +65,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-TODO
+https://developer.ibm.com/announcements/snap-translate-using-tesseract-ocr-watson-language-translator/
 
 # Links
 
